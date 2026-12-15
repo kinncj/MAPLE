@@ -1,4 +1,17 @@
 <div align="center">
+  <a href="https://kinncj.github.io/maple-harness/"><img src="assets/maple-harness-logo.svg" alt="Maple Harness" width="480"></a>
+
+> [!IMPORTANT]
+> **This project has moved and is archived.** MAPLE continues as **Maple Harness**, a different approach built as a harness:
+> **https://kinncj.github.io/maple-harness/**
+>
+> This repository is read-only and no longer maintained.
+
+</div>
+
+---
+
+<div align="center">
   <img src="assets/MAPLE.png" alt="MAPLE" width="200">
   <h1>MAPLE</h1>
   <p><strong>M</strong>ulti-Agent · <strong>A</strong>rtifact-Driven · <strong>P</strong>hase-Gated · <strong>L</strong>ocal-First · <strong>E</strong>nforced</p>
